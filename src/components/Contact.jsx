@@ -3,18 +3,15 @@ import './Contact.css'
 const Contact = () => {
   const myEmail = 'fentatena6@gmail.com'
 
-  // በኮምፒዩተር እና በስልክ በአግባቡ እንዲሰራ የሚያደርግ ፋንክሽን
   const handleEmailClick = (e) => {
     e.preventDefault();
     
-    // ስልክ መሆኑን ወይም አለመሆኑን ለማረጋገጥ
     const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
 
     if (isMobile) {
-      // ስልክ ከሆነ በቀጥታ mailto ይጠቀማል (አፕሊኬሽኑን ለመክፈት)
+
       window.location.href = `mailto:${myEmail}`;
     } else {
-      // ኮምፒዩተር ከሆነ በብራውዘር ውስጥ የጂሜይል ዌብ ገጽ አዲስ ታብ ከፍቶ ያሳያል
       const gmailWebUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${myEmail}`;
       window.open(gmailWebUrl, '_blank', 'noopener,noreferrer');
     }
@@ -41,7 +38,7 @@ const Contact = () => {
               </div>
             </div>
 
-            {/* Social & Email Buttons */}
+            {}
             <div className="social-buttons" style={{ justifyContent: 'center' }}>
               <a 
                 href="https://github.com/fentatena6-cmyk" 
@@ -61,7 +58,7 @@ const Contact = () => {
                 <span>✈️</span> Telegram
               </a>
 
-              {/* Universal Email Button using onClick function */}
+              {}
               <a 
                 href={`mailto:${myEmail}`}
                 onClick={handleEmailClick}
