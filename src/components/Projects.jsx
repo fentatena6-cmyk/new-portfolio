@@ -4,12 +4,12 @@ const Projects = () => {
   const projectsData = [
     {
       id: 1,
-      title: 'QRoute: Smart ScanWay Platform!',
+      title: 'university leave and attendance system',
       description: 'System for tracking and managing organizational IT hardware and assets',
       icon: '💻',
       tags: ['React', 'JavaScript', 'HTML', 'CSS', 'PHP', 'MySQL'],
       liveUrl: 'https://it-asset-management.vercel.app', 
-      githubUrl: 'https://github.com/fentatena6-cmyk/cs-projects' // ወደ cs-projects ሪፖዚቶሪ ይቀየራል
+      githubUrl: 'https://github.com/fentatena6-cmyk/cs-projects' 
     },
     {
       id: 2,
@@ -18,7 +18,7 @@ const Projects = () => {
       icon: '🎨',
       tags: ['React', 'CSS', 'HTML', 'JavaScript'],
       liveUrl: '', 
-      githubUrl: 'https://github.com/fentatena6-cmyk/new-portfolio' // ወደ new-portfolio ሪፖዚቶሪ ይቀየራል
+      githubUrl: 'https://github.com/fentatena6-cmyk/new-portfolio' 
     }
   ]
 
